@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: su-video-generator-backend
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health/ready
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false
+      - key: WHISPER_MODEL
+        value: small
+      - key: WHISPER_DEVICE
+        value: cpu
+      - key: WHISPER_COMPUTE
+        value: int8
+      - key: FFMPEG_ENCODER
+        value: x264
+      - key: MAX_CONCURRENT_JOBS
+        value: "2"
+      - key: JOB_RETENTION_SECONDS
+        value: "86400"
+    disk:
+      name: su-video-output
+      mountPath: /app/output
+      sizeGB: 10
