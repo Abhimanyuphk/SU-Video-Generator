@@ -8,7 +8,7 @@
 
 ## 1. Project Introduction
 
-**SU Video Generator** is a customized, self-hostable AI video-to-Shorts platform built on top of the open-source [OpenShorts](https://github.com/mutonby/openshorts) architecture. It automates the hardest parts of short-form video creation: transcribing speech with word-level timestamps, identifying high-engagement moments with Google Gemini, tracking active speakers in 9:16 vertical framing, burning synchronized captions, and exporting polished clips.
+**SU Video Generator** is a customized, self-hostable AI video-to-Shorts platform built on top of the open-source  architecture. It automates the hardest parts of short-form video creation: transcribing speech with word-level timestamps, identifying high-engagement moments with Google Gemini, tracking active speakers in 9:16 vertical framing, burning synchronized captions, and exporting polished clips.
 
 ## 2. About SU Video Generator
 
