@@ -159,9 +159,3 @@ Screenshots and demo assets are located under `dashboard/public/screens/` (such 
 - Additional regional language presets and custom subtitle font packs
 - Batch URL queue processing from the dashboard
 - Automated end-to-end integration test suite with sample media fixtures
-
-## 15. License and Third-Party Attribution
-
-- **Upstream Attribution**: SU Video Generator is customized from [OpenShorts](https://github.com/mutonby/openshorts).
-- **Core License**: Licensed under the MIT License — see [LICENSE](LICENSE) and [NOTICE](NOTICE) for full copyright and license terms.
-- **Cloud Directory**: Files under `cloud/` remain subject to `cloud/LICENSE` per the upstream `NOTICE`.
